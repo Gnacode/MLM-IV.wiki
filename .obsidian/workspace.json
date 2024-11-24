@@ -1,0 +1,170 @@
+{
+  "main": {
+    "id": "d0c26ea8d95d8524",
+    "type": "split",
+    "children": [
+      {
+        "id": "f5598abc85ad4330",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe7e9864ac15e3f2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MLM‐IV-WIKI-HOME.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MLM‐IV-WIKI-HOME"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7b6b8793c597381e",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f4924c0dd089a80",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89b45c021f109bc7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "92babeb87460ba63",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c3bcd1f88b43632f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e5fb76d0ac135123",
+    "type": "split",
+    "children": [
+      {
+        "id": "c841ce95d83edbd7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "039398e4bbdb7d0b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "MLM‐IV-WIKI-HOME.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for MLM‐IV-WIKI-HOME"
+            }
+          },
+          {
+            "id": "12701e6fd1e7358d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "MLM‐IV-WIKI-HOME.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from MLM‐IV-WIKI-HOME"
+            }
+          },
+          {
+            "id": "6a9dec543e196f73",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "43319a464f5cd840",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "MLM‐IV-WIKI-HOME.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of MLM‐IV-WIKI-HOME"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "fe7e9864ac15e3f2",
+  "lastOpenFiles": [
+    "Home.md",
+    "MLM‐IV-WIKI-HOME.md"
+  ]
+}
