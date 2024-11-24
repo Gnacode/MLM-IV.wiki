@@ -11,17 +11,14 @@
             "id": "fe7e9864ac15e3f2",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "canvas1.canvas",
-                "viewState": {
-                  "x": -106.5,
-                  "y": -81,
-                  "zoom": 0
-                }
+                "file": "MLM‐IV-WIKI-HOME.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "canvas1"
+              "icon": "lucide-file",
+              "title": "MLM‐IV-WIKI-HOME"
             }
           }
         ]
@@ -96,7 +93,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "canvas1.canvas",
+                "file": "MLM‐IV-WIKI-HOME.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -106,7 +103,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for canvas1"
+              "title": "Backlinks for MLM‐IV-WIKI-HOME"
             }
           },
           {
@@ -115,12 +112,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "canvas1.canvas",
+                "file": "MLM‐IV-WIKI-HOME.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from canvas1"
+              "title": "Outgoing links from MLM‐IV-WIKI-HOME"
             }
           },
           {
@@ -142,10 +139,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "canvas1.canvas"
+                "file": "MLM‐IV-WIKI-HOME.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of canvas1"
+              "title": "Outline of MLM‐IV-WIKI-HOME"
             }
           }
         ]
@@ -167,8 +164,8 @@
   },
   "active": "fe7e9864ac15e3f2",
   "lastOpenFiles": [
-    "ITS HERE.md",
-    "MLM‐IV-WIKI-HOME.md",
-    "canvas1.canvas"
+    "HOME.md",
+    "canvas1.canvas",
+    "MLM‐IV-WIKI-HOME.md"
   ]
 }
